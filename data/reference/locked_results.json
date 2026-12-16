@@ -1,0 +1,99 @@
+{
+  "provenance": "Locked numerical reference values supplied by the author in the 2026-08-25 revision brief; used only for reproducibility checks and for quantities whose original /workspace output directory was not mounted in this desktop session.",
+  "data_audit": {
+    "table_cells": 780,
+    "valid_measurements": 772,
+    "missing_measurements": 8,
+    "unflagged_fit_measurements": 745,
+    "candidate_outliers": 27,
+    "magnet_1_candidate_outliers": 15,
+    "manual_corrections": [
+      {"magnet": 1, "component": "Br", "r_mm": 35, "z_mm": 10, "from_mT": 1.05, "to_mT": 1.18},
+      {"magnet": 1, "component": "Br", "r_mm": 35, "z_mm": 15, "from_mT": 1.79, "to_mT": 1.09}
+    ]
+  },
+  "surface_results": {
+    "Bz_peak_mean_mT": 92.112,
+    "Bz_peak_sample_sd_mT": 15.582,
+    "Bz_peak_radius_mean_mm": 9.471,
+    "Bz_peak_radius_sample_sd_mm": 0.190,
+    "Bz_peak_to_center_mean": 2.085,
+    "Bz_peak_to_center_sample_sd": 0.323,
+    "Br_peak_mean_mT": 37.879,
+    "Br_peak_sample_sd_mT": 4.596,
+    "Br_peak_radius_mean_mm": 11.653,
+    "Br_peak_radius_sample_sd_mm": 1.245,
+    "Br_peak_radius_by_height_mm": [11.653, 11.617, 12.273, 13.579, 15.465]
+  },
+  "models": {
+    "full_shared_depth_dipole": {
+      "n": 745, "k": 8, "RMSE_mT": 7.02326, "MAE_mT": 3.10291,
+      "R2": 0.6788655, "BIC": 2957.2567, "depth_mm": 21.80168
+    },
+    "full_fixed_thickness_shared_gap_cylinder": {
+      "n": 745, "k": 9, "RMSE_mT": 1.99980, "MAE_mT": 0.81160,
+      "R2": 0.9739635, "BIC": 1092.1623, "thickness_mm": 1.0
+    },
+    "full_component_gap_free_thickness_cylinder": {
+      "n": 745, "k": 11, "RMSE_mT": 1.60215, "MAE_mT": 0.626135,
+      "median_AE_mT": 0.174403, "R2": 0.9832885, "BIC": 775.0536
+    },
+    "far_shared_depth_dipole": {
+      "n": 453, "k": 8, "RMSE_mT": 0.219509, "MAE_mT": 0.137410,
+      "R2": 0.932845, "BIC": -1324.899, "depth_mm": 5.11741
+    },
+    "far_component_depth_dipole": {
+      "n": 453, "k": 9, "RMSE_mT": 0.171014, "MAE_mT": 0.112360,
+      "R2": 0.959240, "BIC": -1544.961, "depth_z_mm": 3.36659,
+      "depth_r_mm": 6.28484
+    }
+  },
+  "preferred_cylinder": {
+    "R_mm": 11.9705933,
+    "t_mm": 2.05362975,
+    "h_z_mm": 0.1476239,
+    "h_r_mm": 2.3272833,
+    "d_z_mm": 1.1744388,
+    "d_r_mm": 3.3540982,
+    "h_r_minus_h_z_mm": 2.1796594,
+    "volume_m3": 9.2449245e-7,
+    "RMSE_mT": 1.60215,
+    "MAE_mT": 0.626135,
+    "median_AE_mT": 0.174403,
+    "R2": 0.9832885,
+    "component_RMSE_mT": {"Br": 1.388, "Bz": 1.796},
+    "height_RMSE_mT": {"0": 3.281, "5": 1.126, "10": 0.530, "15": 0.367, "20": 0.212},
+    "magnets": [
+      {"magnet": 1, "m_A_m2": 0.347675, "m_halfwidth95_A_m2": 0.006070, "M_kA_m": 376.1, "M_halfwidth95_kA_m": 6.6, "mu0M_T": 0.4726, "mu0M_halfwidth95_T": 0.0083, "profile_M_low_kA_m": 318.7, "profile_M_high_kA_m": 1279.9, "RMSE_mT": 2.309, "rank": 6},
+      {"magnet": 2, "m_A_m2": 0.312212, "m_halfwidth95_A_m2": 0.036307, "M_kA_m": 337.7, "M_halfwidth95_kA_m": 39.3, "mu0M_T": 0.4244, "mu0M_halfwidth95_T": 0.0494, "profile_M_low_kA_m": 286.3, "profile_M_high_kA_m": 1149.5, "RMSE_mT": 1.927, "rank": 7},
+      {"magnet": 3, "m_A_m2": 0.413763, "m_halfwidth95_A_m2": 0.007628, "M_kA_m": 447.6, "M_halfwidth95_kA_m": 8.3, "mu0M_T": 0.5624, "mu0M_halfwidth95_T": 0.0104, "profile_M_low_kA_m": 379.3, "profile_M_high_kA_m": 1523.2, "RMSE_mT": 1.070, "rank": 2},
+      {"magnet": 4, "m_A_m2": 0.401374, "m_halfwidth95_A_m2": 0.019108, "M_kA_m": 434.2, "M_halfwidth95_kA_m": 20.7, "mu0M_T": 0.5456, "mu0M_halfwidth95_T": 0.0260, "profile_M_low_kA_m": 368.0, "profile_M_high_kA_m": 1477.7, "RMSE_mT": 1.139, "rank": 4},
+      {"magnet": 5, "m_A_m2": 0.417161, "m_halfwidth95_A_m2": 0.018006, "M_kA_m": 451.2, "M_halfwidth95_kA_m": 19.5, "mu0M_T": 0.5670, "mu0M_halfwidth95_T": 0.0245, "profile_M_low_kA_m": 382.4, "profile_M_high_kA_m": 1535.7, "RMSE_mT": 1.309, "rank": 1},
+      {"magnet": 6, "m_A_m2": 0.407184, "m_halfwidth95_A_m2": 0.015362, "M_kA_m": 440.4, "M_halfwidth95_kA_m": 16.6, "mu0M_T": 0.5535, "mu0M_halfwidth95_T": 0.0209, "profile_M_low_kA_m": 373.2, "profile_M_high_kA_m": 1499.2, "RMSE_mT": 1.444, "rank": 3},
+      {"magnet": 7, "m_A_m2": 0.379220, "m_halfwidth95_A_m2": 0.004992, "M_kA_m": 410.2, "M_halfwidth95_kA_m": 5.4, "mu0M_T": 0.5155, "mu0M_halfwidth95_T": 0.0068, "profile_M_low_kA_m": 347.4, "profile_M_high_kA_m": 1396.4, "RMSE_mT": 1.729, "rank": 5}
+    ],
+    "mean_M_kA_m": 413.9,
+    "between_magnet_sample_sd_M_kA_m": 42.6,
+    "between_magnet_CV_percent": 10.3
+  },
+  "uncertainty": {
+    "shared_CR1_halfwidth95_mm": {"R": 0.2483, "d_z": 0.3019, "d_r": 0.4620, "h_r_minus_h_z": 0.4263},
+    "correlations": {"t_h_z": -0.995, "t_h_r": -0.972},
+    "leave_one_magnet_out_ranges_mm": {
+      "R": [11.88393, 12.06249], "t": [1.79199, 2.42781],
+      "d_z": [1.09120, 1.27805], "d_r": [3.24672, 3.43092]
+    },
+    "thickness_profile_95_allowed_mm": [0.60, 2.45],
+    "linearized_joint_M_halfwidth95_percent": 78,
+    "include_flagged_M_change_percent": [10.1, 11.3]
+  },
+  "damping": {
+    "small_amplitude_beta_s_inverse": 0.05975898,
+    "small_amplitude_beta_CI95_s_inverse": [0.05870605, 0.06081190],
+    "early_beta_s_inverse": 0.1373677,
+    "transition_time_s": 8.178,
+    "period_s": 0.754297,
+    "damping_ratio": 0.0071739,
+    "quality_factor": 69.697
+  }
+}
